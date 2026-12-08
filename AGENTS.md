@@ -1,4 +1,4 @@
-# Design System — Claude Code Context
+# Design System — Agent Instructions
 
 ## Project Identity
 
